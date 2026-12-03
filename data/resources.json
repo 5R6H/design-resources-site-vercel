@@ -346,6 +346,21 @@
         "region": "全球",
         "country": "全球",
         "city": "在线"
+      },
+      {
+        "name": "Schick Toikka",
+        "url": "https://www.schick-toikka.com/",
+        "tags": [
+          "type",
+          "独立字厂",
+          "type foundry",
+          "Helsinki",
+          "赫尔辛基"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "德国",
+        "city": "柏林"
       }
     ]
   },
