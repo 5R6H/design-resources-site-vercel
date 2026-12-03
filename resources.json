@@ -756,6 +756,22 @@
         "region": "欧洲",
         "country": "挪威",
         "city": "奥斯陆"
+      },
+      {
+        "name": "SevenSix",
+        "url": "https://www.sevensix.co/",
+        "tags": [
+          "摄影",
+          "摄影经纪",
+          "photography",
+          "photography agency",
+          "film",
+          "@sevensix.co"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "英国",
+        "city": "伦敦 / 纽约"
       }
     ]
   },
