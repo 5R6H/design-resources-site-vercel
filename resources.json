@@ -376,6 +376,23 @@
         "region": "欧洲",
         "country": "瑞士",
         "city": "日内瓦"
+      },
+      {
+        "name": "Arcotype",
+        "url": "https://www.arcoty.pe/",
+        "tags": [
+          "type",
+          "字体发现",
+          "相似字体",
+          "字体搭配",
+          "font discovery",
+          "font pairing",
+          "@arcotype"
+        ],
+        "image": null,
+        "region": "北美",
+        "country": "美国",
+        "city": "洛杉矶"
       }
     ]
   },
