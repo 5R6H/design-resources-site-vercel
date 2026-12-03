@@ -361,6 +361,21 @@
         "region": "欧洲",
         "country": "德国",
         "city": "柏林"
+      },
+      {
+        "name": "Optimo",
+        "url": "https://optimo.ch/",
+        "tags": [
+          "type",
+          "独立字厂",
+          "type foundry",
+          "Optimo Type Foundry",
+          "Swiss typography"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "瑞士",
+        "city": "日内瓦"
       }
     ]
   },
