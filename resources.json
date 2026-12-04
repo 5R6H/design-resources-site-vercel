@@ -393,6 +393,38 @@
         "region": "北美",
         "country": "美国",
         "city": "洛杉矶"
+      },
+      {
+        "name": "DDOTT Type Foundry",
+        "url": "https://ddott.net/",
+        "tags": [
+          "type",
+          "独立字厂",
+          "type foundry",
+          "Dominik Thieme",
+          "@ddott_type",
+          "Pen"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "西班牙",
+        "city": "巴塞罗那"
+      },
+      {
+        "name": "Morula Type",
+        "url": "https://www.contemporarytype.com/morula",
+        "tags": [
+          "type",
+          "独立字厂",
+          "type foundry",
+          "Valerio Monopoli",
+          "@morula_type",
+          "MRL Transit"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "西班牙",
+        "city": "巴塞罗那"
       }
     ]
   },
