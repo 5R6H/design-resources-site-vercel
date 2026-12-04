@@ -821,6 +821,22 @@
         "region": "欧洲",
         "country": "英国",
         "city": "伦敦 / 纽约"
+      },
+      {
+        "name": "Ohlman Consorti",
+        "url": "https://www.ohlmanconsorti.com/",
+        "tags": [
+          "艺术指导",
+          "编辑设计",
+          "品牌识别",
+          "art direction",
+          "editorial design",
+          "@ohlmanconsorti"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "法国",
+        "city": "巴黎"
       }
     ]
   },
@@ -911,6 +927,23 @@
         "region": "北美",
         "country": "美国",
         "city": "纽约"
+      },
+      {
+        "name": "IMAGE (Image Media Limited)",
+        "url": "https://imagemedialimited.com/",
+        "tags": [
+          "独立杂志",
+          "摄影",
+          "独立出版",
+          "editorial",
+          "magazine",
+          "@imagemedialimited",
+          "Ohlman Consorti"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "法国",
+        "city": "巴黎"
       }
     ]
   },
