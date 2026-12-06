@@ -425,6 +425,36 @@
         "region": "欧洲",
         "country": "西班牙",
         "city": "巴塞罗那"
+      },
+      {
+        "name": "Edito Type",
+        "url": "https://edito-type.com/",
+        "tags": [
+          "独立字库",
+          "衬线字体",
+          "type foundry",
+          "Sirca",
+          "Alan Madić"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "法国",
+        "city": "巴黎"
+      },
+      {
+        "name": "Storm Type Foundry",
+        "url": "https://www.stormtype.com/",
+        "tags": [
+          "独立字库",
+          "衬线字体",
+          "type foundry",
+          "Jannon Text Medium",
+          "František Štorm"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "捷克",
+        "city": "布拉格"
       }
     ]
   },
