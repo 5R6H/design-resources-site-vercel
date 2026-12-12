@@ -888,20 +888,6 @@
         "city": "沃本"
       },
       {
-        "name": "Multi Form",
-        "url": "https://multi-form.it/",
-        "tags": [
-          "type",
-          "type foundry",
-          "Museum Department",
-          "字体设计"
-        ],
-        "image": null,
-        "region": "欧洲",
-        "country": "意大利",
-        "city": "乌迪内"
-      },
-      {
         "name": "neue Foundry",
         "url": "https://www.neue.shop/",
         "tags": [
@@ -1495,6 +1481,22 @@
         "region": "欧洲",
         "country": "法国",
         "city": "巴黎"
+      },
+      {
+        "name": "Multi Form",
+        "url": "https://multi-form.it/",
+        "tags": [
+          "studio",
+          "creative direction",
+          "Museum Department",
+          "创意指导",
+          "品牌设计",
+          "Formula Type"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "意大利",
+        "city": "乌迪内"
       }
     ]
   },
