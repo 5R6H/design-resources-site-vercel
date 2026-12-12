@@ -484,6 +484,605 @@
           "Joakim Jansson"
         ],
         "image": null
+      },
+      {
+        "name": "205TF",
+        "url": "https://205.tf/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "法国",
+        "city": "里昂"
+      },
+      {
+        "name": "All Purpose Fonts",
+        "url": "https://fonts.allpurpose.studio/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "英国",
+        "city": "伦敦"
+      },
+      {
+        "name": "Bauer Types",
+        "url": "https://bauertypes.com/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计",
+          "Bauer"
+        ],
+        "image": null
+      },
+      {
+        "name": "Berthold",
+        "url": "https://www.myfonts.com/a/font/premium-font-collections/berthold",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "历史字库",
+          "Monotype"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "德国",
+        "city": "柏林"
+      },
+      {
+        "name": "Bitstream",
+        "url": "https://www.myfonts.com/collections/bitstream-foundry",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "历史字库",
+          "Monotype"
+        ],
+        "image": null,
+        "region": "北美",
+        "country": "美国",
+        "city": "Marlborough"
+      },
+      {
+        "name": "Bold Decisions",
+        "url": "https://bold-decisions.biz/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "亚洲",
+        "country": "韩国",
+        "city": "济州岛"
+      },
+      {
+        "name": "Bold Monday",
+        "url": "https://boldmonday.com/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "荷兰",
+        "city": "海牙"
+      },
+      {
+        "name": "Boulevard LAB",
+        "url": "https://www.boulevardtype.com/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计",
+          "Boulevard Beta LAB"
+        ],
+        "image": null,
+        "region": "北美",
+        "country": "加拿大",
+        "city": "维多利亚"
+      },
+      {
+        "name": "Commercial Type",
+        "url": "https://commercialtype.com/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计",
+          "Graphik",
+          "Canela"
+        ],
+        "image": null
+      },
+      {
+        "name": "Counter Forms",
+        "url": "https://counter-forms.com/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "大洋洲",
+        "country": "澳大利亚"
+      },
+      {
+        "name": "Counterfeit",
+        "url": "https://counterfeit.work/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "北美",
+        "country": "加拿大"
+      },
+      {
+        "name": "Erkin Karamemet",
+        "url": "https://erkinkaramemet.com/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "德国",
+        "city": "科隆"
+      },
+      {
+        "name": "Formagari",
+        "url": "https://formagari.com/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "法国",
+        "city": "马赛"
+      },
+      {
+        "name": "Formerly Known",
+        "url": "https://formerly-known.com/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "北美",
+        "country": "美国",
+        "city": "Los Angeles"
+      },
+      {
+        "name": "Formula Type",
+        "url": "https://formulatype.com/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "意大利",
+        "city": "乌迪内"
+      },
+      {
+        "name": "Gärde Design Foundry (GD Foundry)",
+        "url": "https://foundry.gardedesign.com/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "瑞典",
+        "city": "斯德哥尔摩"
+      },
+      {
+        "name": "Grilli Type",
+        "url": "https://www.grillitype.com/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计",
+          "GT America",
+          "GT Sectra"
+        ],
+        "image": null
+      },
+      {
+        "name": "HAL Typefaces",
+        "url": "https://www.haltypefaces.com/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "德国",
+        "city": "柏林"
+      },
+      {
+        "name": "HEX Projects",
+        "url": "https://hex.xyz/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "北美",
+        "country": "美国",
+        "city": "纽约"
+      },
+      {
+        "name": "ITC (International Typeface Corporation)",
+        "url": "https://www.myfonts.com/collections/itc-foundry",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "历史字库",
+          "Monotype"
+        ],
+        "image": null,
+        "region": "北美",
+        "country": "美国",
+        "city": "纽约"
+      },
+      {
+        "name": "Kimera",
+        "url": "https://kimeracorp.eu/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "德国",
+        "city": "慕尼黑"
+      },
+      {
+        "name": "Letters from Sweden",
+        "url": "https://lettersfromsweden.se/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "瑞典",
+        "city": "斯德哥尔摩"
+      },
+      {
+        "name": "Linotype",
+        "url": "https://www.linotype.com/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "历史字库",
+          "Monotype"
+        ],
+        "image": null
+      },
+      {
+        "name": "Luzi Type",
+        "url": "https://luzi-type.ch/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "瑞士",
+        "city": "伯尔尼"
+      },
+      {
+        "name": "Mark Simonson Studio",
+        "url": "https://www.marksimonson.com/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "北美",
+        "country": "美国",
+        "city": "Saint Paul"
+      },
+      {
+        "name": "Mass-Driver",
+        "url": "https://mass-driver.com/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "荷兰",
+        "city": "海牙"
+      },
+      {
+        "name": "Matter of Sorts",
+        "url": "https://matterofsorts.com/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "大洋洲",
+        "country": "澳大利亚",
+        "city": "墨尔本"
+      },
+      {
+        "name": "Maxitype",
+        "url": "https://maxitype.com/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "瑞士",
+        "city": "日内瓦"
+      },
+      {
+        "name": "Monotype",
+        "url": "https://www.monotype.com/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体集团"
+        ],
+        "image": null,
+        "region": "北美",
+        "country": "美国",
+        "city": "沃本"
+      },
+      {
+        "name": "Multi Form",
+        "url": "https://multi-form.it/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "意大利",
+        "city": "乌迪内"
+      },
+      {
+        "name": "neue Foundry",
+        "url": "https://www.neue.shop/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计",
+          "Neue"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "德国",
+        "city": "Detmold"
+      },
+      {
+        "name": "Newglyph",
+        "url": "https://newglyph.com/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "瑞士",
+        "city": "洛桑"
+      },
+      {
+        "name": "Omnitype",
+        "url": "https://omnitype.ch/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "瑞士",
+        "city": "洛桑"
+      },
+      {
+        "name": "Out of the Dark",
+        "url": "https://www.outofthedark.swiss/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "瑞士",
+        "city": "苏黎世"
+      },
+      {
+        "name": "Peregrin Studio",
+        "url": "https://peregrinstudio.com/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计",
+          "Denton",
+          "Systemia"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "英国"
+      },
+      {
+        "name": "Poem Editions",
+        "url": "https://www.poem-editions.com/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "德国",
+        "city": "法兰克福"
+      },
+      {
+        "name": "Production Type",
+        "url": "https://productiontype.com/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "法国",
+        "city": "巴黎"
+      },
+      {
+        "name": "Rebekka Hausmann",
+        "url": "https://rebekkahausmann.de/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "瑞士",
+        "city": "洛桑"
+      },
+      {
+        "name": "Sharp Type",
+        "url": "https://www.sharptype.co/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计",
+          "Ogg",
+          "Sharp Grotesk"
+        ],
+        "image": null
+      },
+      {
+        "name": "Source Type",
+        "url": "https://www.sourcetype.com/typefaces/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "瑞士",
+        "city": "苏黎世"
+      },
+      {
+        "name": "Virgile Flores",
+        "url": "https://www.virgileflores.com/typefoundry",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "北美",
+        "country": "美国",
+        "city": "纽约"
+      },
+      {
+        "name": "Weekend Type",
+        "url": "https://weekendtype.xyz/",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "英国",
+        "city": "布莱顿"
+      },
+      {
+        "name": "WiseType",
+        "url": "https://wisetype.nl/typefaces",
+        "tags": [
+          "type",
+          "type foundry",
+          "Museum Department",
+          "字体设计"
+        ],
+        "image": null,
+        "region": "欧洲",
+        "country": "荷兰",
+        "city": "鹿特丹"
       }
     ]
   },
