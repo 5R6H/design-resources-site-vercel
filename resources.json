@@ -472,6 +472,18 @@
         "region": "欧洲",
         "country": "德国",
         "city": "柏林"
+      },
+      {
+        "name": "Museum Department",
+        "url": "https://museumdepartment.com/",
+        "tags": [
+          "type",
+          "字体应用档案",
+          "设计案例",
+          "fonts in use",
+          "Joakim Jansson"
+        ],
+        "image": null
       }
     ]
   },
